@@ -1,0 +1,9 @@
+.vs/
+**/.vs/
+.vscode/
+__pycache__/
+*.pyc
+bin/
+obj/
+Debug/
+Release/    
